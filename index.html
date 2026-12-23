@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vive Re Xion (VRX) — Play Together, Grow Together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- TOP UTILITY BAR (UNNES STYLE) -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-badge">Official</span>
+        <span>Naungan Yayasan Aditya Saputra (ADTRA) · Kabinet Nishchaya</span>
+      </div>
+      <div class="topbar-links">
+        <a href="#pengumuman">Pengumuman</a>
+        <a href="#kontak">Hubungi Kami</a>
+        <a href="portal.html"><strong>My VRX Portal</strong></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN STICKY NAVBAR -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="brand-logo" aria-label="Vive Re Xion Home">
+        <img src="assets/vrx-logo-white.png" alt="Logo Vive Re Xion (VRX)" />
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#beranda" class="active">Beranda</a></li>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#grup">Grup WA</a></li>
+        <li><a href="#peta">Peta Member</a></li>
+        <li><a href="#pengumuman">Pengumuman</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+        <li><a href="portal.html" class="nav-cta">Portal Member</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO BANNER -->
+  <section class="hero" id="beranda">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-eyebrow">
+          <span class="hero-dot"></span>
+          <span>Est. 18 November 2019 · Komunitas Online Lintas Provinsi</span>
+        </div>
+        <h1>Vive Re Xion <span>(VRX)</span></h1>
+        <div class="hero-tagline">Play Together, Grow Together</div>
+        <p>
+          Portal resmi komunitas gaming, tongkrongan, diskusi, dan kreativitas online di bawah naungan
+          <strong>Yayasan Aditya Saputra (ADTRA)</strong> bersama <strong>Kabinet Nishchaya</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="#grup" class="btn btn-primary">Jelajahi 10 Grup WA</a>
+          <a href="portal.html" class="btn btn-outline-light">Buat VMC &amp; Voting</a>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <img src="assets/vrx-logo-white.png" alt="VRX White Logo" class="hero-card-logo" />
+        <div class="hero-card-title">Identitas Resmi Komunitas</div>
+        <p style="font-size:0.86rem; color:rgba(255,255,255,0.82); margin-bottom:0;">
+          Dari server Minecraft PE <em>KejuCraft Network</em> hingga komunitas multi-grup WhatsApp yang aktif di seluruh Indonesia.
+        </p>
+        <div class="hero-card-meta">
+          <div class="hero-mini-stat">
+            <strong>24</strong>
+            <span>Member Aktif</span>
+          </div>
+          <div class="hero-mini-stat">
+            <strong>10</strong>
+            <span>Grup Komunitas</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- QUICK ACCESS STRIP -->
+  <div class="container quick-strip-wrap">
+    <div class="quick-strip">
+      <a href="portal.html#vmc" class="quick-item">
+        <div class="quick-icon">ID</div>
+        <div>
+          <h3>VMC Member Card</h3>
+          <p>Kartu anggota resmi &amp; NIY otomatis</p>
+        </div>
+      </a>
+      <a href="portal.html#sertifikat" class="quick-item">
+        <div class="quick-icon">SC</div>
+        <div>
+          <h3>Sertifikat Digital</h3>
+          <p>Bukti keanggotaan aktif VRX</p>
+        </div>
+      </a>
+      <a href="portal.html#voting" class="quick-item">
+        <div class="quick-icon">VT</div>
+        <div>
+          <h3>Voting Member</h3>
+          <p>Polling khusus anggota login</p>
+        </div>
+      </a>
+      <a href="#grup" class="quick-item">
+        <div class="quick-icon">WA</div>
+        <div>
+          <h3>10 Grup Komunitas</h3>
+          <p>Akses publik seluruh link grup WA</p>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <!-- 10 GRUP KOMUNITAS WHATSAPP -->
+  <section class="section" id="grup">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Ekosistem Komunitas WA</span>
+          <h2 class="section-title">10 Grup di Dalam Komunitas VRX</h2>
+          <p class="section-desc">
+            Seluruh grup di bawah ini terhubung dalam satu payung Komunitas WhatsApp Vive Re Xion. Link undangan terbuka untuk umum.
+          </p>
+        </div>
+        <a href="portal.html" class="btn btn-outline btn-sm">Lihat di Portal Member →</a>
+      </div>
+
+      <div class="groups-grid" id="groupsGrid"></div>
+    </div>
+  </section>
+
+  <!-- STATISTIK & PETA PENYEBARAN ANGGOTA -->
+  <section class="section section-navy" id="peta">
+    <div class="container">
+      <div class="section-header" style="justify-content:center; text-align:center;">
+        <div>
+          <span class="section-kicker">Statistik &amp; Sebaran</span>
+          <h2 class="section-title">VRX dalam Angka</h2>
+          <p class="section-desc" style="margin-inline:auto;">
+            Peta penyebaran dan jumlah anggota aktif Vive Re Xion per provinsi/wilayah di Indonesia.
+          </p>
+        </div>
+      </div>
+
+      <div class="stats-grid" id="statsGrid"></div>
+      <div class="region-grid" id="regionGrid"></div>
+
+      <!-- PETA SVG INDONESIA INTERAKTIF -->
+      <div class="map-card">
+        <div class="map-card-head">
+          <h3>Peta Penyebaran Anggota Vive Re Xion</h3>
+          <span>Ketuk / arahkan titik biru untuk melihat detail provinsi</span>
+        </div>
+
+                <div class="terrain-map-wrap" id="terrainMapWrap">
+          <img src="assets/indonesia-terrain-map.jpg" alt="Peta Topografi Penyebaran Anggota VRX di Indonesia" class="terrain-map-img" decoding="async" />
+          <div id="mapPins"></div>
+        </div>
+
+<div class="map-tooltip" id="mapTooltip">
+          <span><strong>Jawa Tengah</strong> — titik konsentrasi member terbesar VRX</span>
+          <strong style="color:var(--blue-400);">9 Member</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFIL, SEJARAH & STRUKTUR -->
+  <section class="section section-alt" id="profil">
+    <div class="container">
+      <div class="split-grid">
+                <div class="info-box">
+          <span class="section-kicker">Profil &amp; Sejarah</span>
+          <h2 class="section-title" style="font-size:1.7rem;">Perjalanan Panjang Vive Re Xion</h2>
+          <p style="color:var(--text-muted); font-size:0.92rem; margin-top:10px;">
+            Pandemi COVID-19 mengubah keseharian banyak pelajar dan pemuda di Indonesia, sekaligus melahirkan ruang pertemuan baru lewat server multiplayer <em>Minecraft Bedrock</em>. Dari sanalah kisah <strong>Vive Re Xion (VRX)</strong> bermula—bukan sekadar klan game, melainkan rumah yang bertahan melewati konflik, perpisahan, dan kebangkitan berkali-kali.
+          </p>
+
+          <div class="timeline">
+            <div class="timeline-item">
+              <strong>1. Awal di KejuCraft Network (2019 · Gen 0)</strong>
+              <span>Di server <em>KejuCraft Network</em> milik <strong>Galonaquaa</strong>, seorang pemain asal Jawa Tengah bernama <strong>ItzPutra</strong> masuk dari nol dan mendirikan faction <strong>Vive Re Xion (VRX)</strong> bersama pendiri kedua, <strong>Aditya Bayu</strong>.</span>
+            </div>
+            <div class="timeline-item">
+              <strong>2. Puncak Kejayaan Faction ADTRA</strong>
+              <span>Saat Aditya Bayu mulai jarang aktif, ItzPutra mendirikan faction kedua bernama <strong>Aditya Saputra (ADTRA)</strong>—gabungan nama keduanya. ADTRA melesat menembus <strong>Top 10 besar faction</strong> di KejuCraft Network.</span>
+            </div>
+            <div class="timeline-item">
+              <strong>3. Konflik, Perang Mars &amp; Masa Runtuh</strong>
+              <span>Kejayaan ADTRA terguncang oleh berbagai konflik, termasuk perang melawan faction <strong>Mars</strong> yang dipimpin mantan anggota VRX, <strong>Daniel</strong>. Masa itu berakhir pahit ketika ItzPutra di-ban dari KejuCraft akibat spam di grup WhatsApp server.</span>
+            </div>
+            <div class="timeline-item">
+              <strong>4. Kebangkitan VRX 2</strong>
+              <span>Tak berhenti di situ, ItzPutra kembali dengan akun kedua dan mendirikan <strong>VRX 2</strong>. Dari titik inilah berbagai member baru dari generasi kedua hingga generasi sekarang mulai bergabung.</span>
+            </div>
+            <div class="timeline-item">
+              <strong>5. Era Celestial SMP, The Cube &amp; Eagle SMP</strong>
+              <span>Ketika KejuCraft meredup sementara, member VRX membangun server mandiri <strong>Celestial SMP</strong>, bertransformasi menjadi <strong>The Cube Network</strong>, serta realm <strong>Eagle SMP</strong>. Ketiganya menjadi wadah penyaring yang melahirkan member-member solid VRX.</span>
+            </div>
+            <div class="timeline-item">
+              <strong>6. Independen &amp; Yayasan ADTRA (2026)</strong>
+              <span>VRX sempat kembali ke KejuCraft sebelum akhirnya dibubarkan admin server akibat sejumlah masalah, lalu KejuCraft pun tutup karena sepi pemain. Kini VRX berdiri <strong>independen</strong> di bawah perlindungan <strong>Yayasan Aditya Saputra (ADTRA)</strong> bersama <strong>Kabinet Nishchaya</strong>.</span>
+            </div>
+          </div>
+
+          <details style="margin-top:16px; background:var(--blue-50); border:1px solid var(--blue-100); border-radius:10px; padding:12px 14px;">
+            <summary style="cursor:pointer; font-weight:700; font-size:0.86rem; color:var(--navy-900);">Baca Narasi Sejarah Lengkap</summary>
+            <div style="margin-top:10px; font-size:0.85rem; color:var(--text-muted); line-height:1.68; display:grid; gap:10px;">
+              <p>COVID-19 menjadi awal perubahan hidup bagi banyak orang, terutama para pelajar dan pemuda di Indonesia. Pada tahun 2019, berbagai pemain tanah air membangun server multiplayer di <em>Minecraft Bedrock</em>. Salah satunya adalah <strong>KejuCraft Network</strong> yang didirikan oleh <strong>Galonaquaa</strong>.</p>
+              <p>Seorang pemain dari Jawa Tengah bernama <strong>ItzPutra</strong> masuk ke server tersebut dengan pengalaman seadanya. Dari pengembaraan itulah ia mendirikan faction <strong>Vive Re Xion (VRX)</strong> yang perlahan tumbuh menjadi salah satu faction besar. Ketika pendiri keduanya, <strong>Aditya Bayu</strong>, mulai jarang online, ItzPutra mendirikan faction kedua bernama <strong>Aditya Saputra (ADTRA)</strong>—perpaduan namanya dan nama pendiri keduanya—yang berhasil menembus <strong>Top 10 besar</strong> di KejuCraft.</p>
+              <p>Namun, kejayaan ADTRA tidak luput dari badai konflik. Salah satu yang terbesar adalah perang menghadapi faction <strong>Mars</strong> yang didirikan mantan anggota VRX, <strong>Daniel</strong>. ADTRA akhirnya runtuh menyusul insiden ban terhadap ItzPutra akibat spam di grup WhatsApp KejuCraft.</p>
+              <p>Semangat itu tak padam. ItzPutra kembali menggunakan akun kedua dan melahirkan <strong>VRX 2</strong>, tempat member generasi kedua hingga saat ini mulai berkumpul. Saat KejuCraft meredup, para anggota berinisiatif membangun <strong>Celestial SMP</strong>, berlanjut ke <strong>The Cube Network</strong>, serta realm <strong>Eagle SMP</strong>—seluruhnya menjadi penyaring alami bagi anggota yang setia hingga kini.</p>
+              <p>Meski sempat kembali ke KejuCraft dan mengalami tragedi pembubaran oleh admin server sebelum akhirnya KejuCraft tutup permanen karena sepi pemain, VRX memilih bangkit sebagai <strong>komunitas independen</strong>. Untuk melindungi rumah bersama ini, sang pendiri menginisiasi pembentukan badan pelindung bernama <strong>Yayasan Aditya Saputra (ADTRA)</strong>, yang kini menaungi seluruh 10 grup aktif Vive Re Xion bersama <strong>Kabinet Nishchaya</strong>.</p>
+            </div>
+          </details>
+        </div>
+
+<div class="info-box" id="struktur">
+          <span class="section-kicker">Tata Kelola Organisasi</span>
+          <h2 class="section-title" style="font-size:1.75rem; margin-bottom:16px;">Struktur Pengurus</h2>
+          <div class="org-chain" id="orgChain"></div>
+          <div style="margin-top:18px; padding:14px; background:var(--blue-50); border-radius:10px; font-size:0.84rem; color:var(--text-muted);">
+            <strong style="color:var(--navy-900);">Sistem NIY Otomatis:</strong>
+            Format nomor induk anggota VRX mengikuti kode <code>GGGNNNYYYY</code> (3 digit generasi · 3 digit urutan gabung di bulan itu · 4 digit tahun bergabung). Generasi dimulai dari <strong>Gen 0 (2019)</strong> dengan 2 generasi per tahun.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PENGUMUMAN & AGENDA EVENT -->
+  <section class="section" id="pengumuman">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Informasi Terbaru</span>
+          <h2 class="section-title">Papan Pengumuman &amp; Event</h2>
+          <p class="section-desc">
+            Diperbarui langsung oleh pengurus Kabinet Nishchaya melalui Panel Admin di Portal Member.
+          </p>
+        </div>
+        <a href="portal.html#admin" class="btn btn-navy btn-sm">Kelola di Panel Admin</a>
+      </div>
+
+      <div class="news-events-grid">
+        <div>
+          <h3 style="margin-bottom:14px; color:var(--navy-900);">Pengumuman</h3>
+          <div class="news-list" id="announcementsList"></div>
+        </div>
+        <div>
+          <h3 style="margin-bottom:14px; color:var(--navy-900);">Agenda &amp; Event</h3>
+          <div class="event-list" id="eventsList"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="kontak">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/vrx-logo-white.png" alt="Logo Vive Re Xion (VRX)" class="footer-logo" />
+          <p style="font-size:0.86rem; max-width:340px;">
+            Komunitas online gaming, tongkrongan, diskusi, dan karya kreatif. <strong>Play Together, Grow Together.</strong>
+          </p>
+          <p style="font-size:0.78rem; margin-top:10px; color:rgba(255,255,255,0.6);">
+            Dinaungi oleh Yayasan Aditya Saputra (ADTRA) · Kabinet Nishchaya.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navigasi</h4>
+          <ul class="footer-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#profil">Profil &amp; Sejarah</a></li>
+            <li><a href="#grup">10 Grup WhatsApp</a></li>
+            <li><a href="#peta">Peta Penyebaran</a></li>
+            <li><a href="#pengumuman">Pengumuman &amp; Event</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Portal Member</h4>
+          <ul class="footer-links">
+            <li><a href="portal.html">Login / Daftar Akun</a></li>
+            <li><a href="portal.html#vmc">VMC Member Card</a></li>
+            <li><a href="portal.html#sertifikat">Sertifikat Keanggotaan</a></li>
+            <li><a href="portal.html#voting">Voting Member</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Sosmed &amp; Kontak</h4>
+          <ul class="footer-links" id="footerSocials"></ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2019–2026 Vive Re Xion (VRX) · Yayasan Aditya Saputra (ADTRA)</span>
+        <span>Ketua Yayasan: ItzPutraaaaa</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/vrx-api.js"></script>
+  <script>
+    (async () => {
+    const { VRX_CONFIG, VRX_GROUPS, VRX_STATS, VRX_ORG_STRUCTURE } = window;
+    const { getAnnouncements, getEvents } = window.VRX_APP;
+
+    const navToggle = document.getElementById('navToggle');
+    const navLinks = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+    // Render 10 Groups
+    document.getElementById('groupsGrid').innerHTML = VRX_GROUPS.map(g => `
+      <article class="group-card ${g.special ? 'special' : ''}">
+        <div class="group-head">
+          <div class="group-logo-box">
+            <img src="${g.logo}" alt="${g.name}" loading="lazy" decoding="async" onerror="this.style.display='none'; this.parentElement.textContent='${g.code}';" />
+          </div>
+          <div>
+            <span class="group-badge">${g.category}</span>
+            <h3>${g.name}</h3>
+          </div>
+        </div>
+        <p>${g.desc}</p>
+        <div class="group-actions">
+          <span style="font-size:0.75rem; color:var(--text-muted); font-weight:600;">WhatsApp Group</span>
+          <a href="${g.waLink}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Gabung →</a>
+        </div>
+      </article>
+    `).join('');
+
+    // Render Stats
+    document.getElementById('statsGrid').innerHTML = `
+      <div class="stat-card">
+        <div class="stat-number">${VRX_STATS.totalMembers}</div>
+        <div class="stat-label">Member Aktif</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">${VRX_STATS.totalGroups}</div>
+        <div class="stat-label">Grup Komunitas WA</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">${VRX_STATS.foundedYear}</div>
+        <div class="stat-label">Tahun Berdiri (${VRX_STATS.yearsActive}+ Th)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">${VRX_STATS.regions.length}</div>
+        <div class="stat-label">Provinsi / Wilayah</div>
+      </div>
+    `;
+
+    document.getElementById('regionGrid').innerHTML = VRX_STATS.regions
+      .map(r => `<span class="region-pill">${r.name}: <strong>${r.count}</strong></span>`)
+      .join('');
+
+    // Render Interactive Terrain Map Pins
+    const pinsWrap = document.getElementById('mapPins');
+    const tooltip = document.getElementById('mapTooltip');
+    pinsWrap.innerHTML = VRX_STATS.regions.map((r, i) => `
+      <button type="button" class="map-pin-btn ${i === 0 ? 'active' : ''}" data-idx="${i}"
+        aria-label="${r.name}: ${r.count} member"
+        style="left:${r.left}%; top:${r.top}%; width:${r.size}px; height:${r.size}px;">
+        ${r.count}
+      </button>
+    `).join('');
+
+    function showPinInfo(idx) {
+      const r = VRX_STATS.regions[idx];
+      if (!r) return;
+      pinsWrap.querySelectorAll('.map-pin-btn').forEach(b => b.classList.toggle('active', Number(b.dataset.idx) === idx));
+      const pct = Math.round((r.count / VRX_STATS.totalMembers) * 100);
+      tooltip.innerHTML = `
+        <span><strong>${r.name}</strong> — sekitar ${pct}% dari total anggota aktif VRX</span>
+        <strong style="color:var(--blue-400);">${r.count} Member</strong>
+      `;
+    }
+
+    pinsWrap.querySelectorAll('.map-pin-btn').forEach(el => {
+      const idx = Number(el.dataset.idx);
+      el.addEventListener('mouseenter', () => showPinInfo(idx));
+      el.addEventListener('click', () => showPinInfo(idx));
+      el.addEventListener('focus', () => showPinInfo(idx));
+    });
+
+    // Org Structure
+    document.getElementById('orgChain').innerHTML = VRX_ORG_STRUCTURE.map(item => `
+      <div class="org-tier ${item.top ? 'top' : ''}">
+        <div>
+          <h4>${item.role}</h4>
+          <span>${item.detail}</span>
+        </div>
+      </div>
+    `).join('');
+
+    // Footer Socials
+    document.getElementById('footerSocials').innerHTML = `
+      <li><a href="${VRX_CONFIG.socials.instagram}" target="_blank" rel="noopener">Instagram (${VRX_CONFIG.socials.instagramHandle})</a></li>
+      <li><a href="#grup">Discord — cek deskripsi Grup Utama</a></li>
+      <li><a href="${VRX_CONFIG.socials.whatsapp}" target="_blank" rel="noopener">Komunitas WhatsApp</a></li>
+      <li><a href="${VRX_CONFIG.socials.gmail}">${VRX_CONFIG.socials.emailAddress}</a></li>
+    `;
+
+    // Announcements & Events
+    const [announcements, events] = await Promise.all([getAnnouncements(), getEvents()]);
+    document.getElementById('announcementsList').innerHTML = announcements.map(a => `
+      <article class="news-card">
+        <div class="news-meta">
+          <span class="tag">${a.category || 'Info'}</span>
+          <span>${a.date || ''}</span>
+        </div>
+        <h3>${a.title}</h3>
+        <p>${a.body}</p>
+      </article>
+    `).join('') || '<p style="color:var(--text-muted)">Belum ada pengumuman.</p>';
+
+    document.getElementById('eventsList').innerHTML = events.map(e => `
+      <article class="event-card">
+        <div class="event-date-box">
+          <span class="day">${e.day || '01'}</span>
+          <span class="mon">${e.month || 'Jan'}</span>
+        </div>
+        <div>
+          <h3>${e.title}</h3>
+          <p style="font-size:0.78rem; color:var(--blue-600); font-weight:700; margin-bottom:4px;">${e.location || 'Komunitas VRX'}</p>
+          <p>${e.desc || ''}</p>
+        </div>
+      </article>
+    `).join('') || '<p style="color:var(--text-muted)">Belum ada event terjadwal.</p>';
+    })();
+  </script>
+</body>
+</html>
